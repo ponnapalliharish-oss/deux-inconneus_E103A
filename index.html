@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gig Worker Earnings Transparency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TITLE CENTERED -->
+<div class="title">
+  <h1>Gig Worker Earnings Transparency</h1>
+  <p>Understand profit, fairness, and algorithmic decisions clearly</p>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main-layout">
+
+  <!-- LEFT SIDE -->
+  <div class="box">
+
+    <label>Distance Covered (km)</label>
+    <input type="number" id="distance">
+
+    <label>Hours Worked</label>
+    <input type="number" id="hours">
+
+    <label>Time Slot</label>
+    <select id="time">
+      <option value="normal">Normal</option>
+      <option value="peak">Peak</option>
+    </select>
+
+    <label>Incentives Earned (₹)</label>
+    <input type="number" id="incentive">
+
+    <label>Total Expenses (₹)</label>
+    <input type="number" id="expense">
+
+    <button onclick="calculate()">Calculate</button>
+
+    <!-- CLICKABLE SECTIONS -->
+    <div class="tabs">
+      <button onclick="showSection('profit')">Profit / Loss</button>
+      <button onclick="showSection('transparency')">Transparency</button>
+      <button onclick="showSection('change')">Change</button>
+      <button onclick="showSection('fairness')">Fairness</button>
+      <button onclick="showSection('summary')">Summary</button>
+    </div>
+
+    <!-- SECTIONS -->
+    <div id="profit" class="content"><p id="result"></p></div>
+    <div id="transparency" class="content"><p id="breakdown"></p></div>
+    <div id="change" class="content"><p id="changeText"></p></div>
+    <div id="fairness" class="content"><p id="fairnessText"></p></div>
+    <div id="summary" class="content"><p id="summaryText"></p></div>
+
+  </div>
+
+  <!-- RIGHT SIDE GRAPH -->
+  <div class="graph-box">
+    <h3>Earnings vs Expenses</h3>
+    <canvas id="chart" width="300" height="220"></canvas>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
